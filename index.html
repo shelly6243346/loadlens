@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoadLens — quoting desk for small moving companies</title>
+  <meta name="description" content="LoadLens turns room photos, short videos, and chat messages into an inventory, a crew and truck plan, and a quote you approve before the customer sees it.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="marketing">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#f4efe6"/>
+          <circle cx="14" cy="14" r="6.5" fill="none" stroke="#1e4a42" stroke-width="2"/>
+          <circle cx="14" cy="14" r="2.2" fill="#c4622d"/>
+          <path d="M19 19 L25 25" stroke="#1e4a42" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        LoadLens
+      </a>
+      <button class="btn btn-ghost nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="On this page">
+        <a href="#problem">Problem</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="app/index.html#inbox/maya">Open the sample desk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">For owners and the person who answers the phone</p>
+          <h1>Quote the move from the photos already in the chat.</h1>
+          <p class="lede">LoadLens is a quoting desk for independent moving companies. A customer sends room photos, a short video, or a text. The desk drafts an itemized inventory, cubic feet, weight, crew, truck, and hours. Someone in your office checks it. You approve the quote. Only then does it go back to the customer to book and pay a deposit.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="app/index.html#inbox/maya">Open the sample desk</a>
+            <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+          </div>
+          <p class="fine">Built for companies with 2–20 trucks. This demo runs in the browser. No account, no server, no live model.</p>
+          <ul class="trust">
+            <li>Shared inbox for text, WhatsApp, and web chat</li>
+            <li>You approve before a price is sent</li>
+            <li>Sample company included</li>
+          </ul>
+        </div>
+        <article class="demo-card" aria-labelledby="demo-title">
+          <header>
+            <div>
+              <p class="who" id="demo-title">Maya Chen · sample lead</p>
+              <p class="sub">WhatsApp · survey in progress</p>
+            </div>
+            <span class="pill">Sample</span>
+          </header>
+          <div class="demo-body">
+            <div class="demo-photos" id="demo-photos"></div>
+            <p id="demo-fallback">Maya sent four room photos, an 18-second stair video, and a note about street parking and books. The desk drafts the inventory from those, with the math visible.</p>
+            <div class="demo-note" id="demo-note">Open the conversation to see the draft list and the quote waiting for approval.</div>
+            <dl class="figures" id="demo-figures"></dl>
+            <p style="margin-top:12px"><a class="btn btn-copper" href="app/index.html#inbox/maya">Open this conversation</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="wrap">
+        <p class="eyebrow">The problem</p>
+        <h2>The job is sold in a chat thread. The quote is still a guess.</h2>
+        <p class="lede">A small fleet does not have a call center. The owner, a partner, or one office person is pricing the move between dispatch calls. The photos are already on the phone. The cube sheet is somewhere else.</p>
+        <div class="problem-grid">
+          <article class="card">
+            <p class="idx">01</p>
+            <h3>Photos live on a personal phone</h3>
+            <p>A driver or the owner has the WhatsApp thread. The person writing the quote is looking at a forwarded screenshot, or at nothing.</p>
+          </article>
+          <article class="card">
+            <p class="idx">02</p>
+            <h3>The cube sheet is a private language</h3>
+            <p>A sofa is 50 cubic feet if you remember the sheet. A new hire will not. The number that goes out is whatever they felt that morning.</p>
+          </article>
+          <article class="card">
+            <p class="idx">03</p>
+            <h3>One number, no list</h3>
+            <p>The customer hears a price. On move day the piano, the third-floor turn, or the long carry was never written down, and the truck is the wrong size.</p>
+          </article>
+          <article class="card">
+            <p class="idx">04</p>
+            <h3>Friday’s quote dies over the weekend</h3>
+            <p>Nobody owns the follow-up. The lead sits in a thread until someone remembers it, which is often after the customer booked someone else.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <p class="eyebrow">What the desk does</p>
+        <h2>One place to read the thread, check the list, and send a price you can defend.</h2>
+        <div class="feature-grid">
+          <article class="card">
+            <h3>Shared chat inbox</h3>
+            <p>Text, WhatsApp, and the web chat land in one queue. The office can see who is waiting without opening someone’s personal phone.</p>
+          </article>
+          <article class="card">
+            <h3>Inventory from the thread</h3>
+            <p>Room photos, a short video, and the customer’s words become an itemized list: furniture, boxes, and specialty pieces such as pianos. You can edit every row.</p>
+          </article>
+          <article class="card">
+            <h3>Cubic feet and weight</h3>
+            <p>Each line has a cube and a typical weight. Totals are quantity times those figures, shown as you change them. Weight is a planning estimate, not a scale ticket.</p>
+          </article>
+          <article class="card">
+            <h3>Crew, truck, and hours</h3>
+            <p>The desk recommends a crew size, a truck, and hours, and shows the arithmetic. You can override any of it before a quote exists.</p>
+          </article>
+          <article class="card">
+            <h3>Access flags</h3>
+            <p>Stairs, a tight turn, a long carry, an elevator, and parking are called out and added to the hours. “Third floor” is counted as flights you can correct.</p>
+          </article>
+          <article class="card">
+            <h3>Approval, then the deposit</h3>
+            <p>Hourly or flat. Nothing is sent until a person approves it. The customer books and the deposit is recorded in the same thread. In this demo, no card is charged.</p>
+          </article>
+        </div>
+        <div class="split">
+          <article class="card">
+            <h3>You still do</h3>
+            <ul>
+              <li>Answer the customer in your own words</li>
+              <li>Correct the list when a photo is wrong</li>
+              <li>Choose hourly or a binding figure</li>
+              <li>Approve the quote, or send it back</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>The desk does</h3>
+            <ul>
+              <li>Keep the leads in one inbox</li>
+              <li>Draft the inventory and the access flags</li>
+              <li>Add up cube, weight, hours, and line items</li>
+              <li>Hold follow-ups and the jobs calendar</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Five steps, and a person still signs the price.</h2>
+        <ol class="steps">
+          <li><span class="step-num">1</span><div><strong>The lead lands in one inbox.</strong> WhatsApp, a text, or the chat on your site. The sample desk already has ten invented leads.</div></li>
+          <li><span class="step-num">2</span><div><strong>The desk drafts the inventory.</strong> In this demo the draft is a fixed set of rules — photo labels, words in the message, and a cube sheet — not a live model. The same thread always produces the same list.</div></li>
+          <li><span class="step-num">3</span><div><strong>Your office edits the list.</strong> Change a quantity and the cubic feet change with it. Add the piece the photo missed.</div></li>
+          <li><span class="step-num">4</span><div><strong>You price it.</strong> Crew, truck, hours, specialty fees, and either an hourly total or a binding figure with a cushion you set.</div></li>
+          <li><span class="step-num">5</span><div><strong>You approve, then it can be sent.</strong> The customer replies in the thread to book. The deposit and the job land on the calendar.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <div class="wrap">
+        <p class="eyebrow">Demo preview</p>
+        <h2>Northline Moving is not a real company.</h2>
+        <p class="lede">The sample desk is a 6-truck mover in Portland, with an owner named Alex Rivera. Maya, Andre, Ellen, and the rest are invented. Use the desk as your office would: open Maya’s photos, change a quantity, and watch the quote wait for approval.</p>
+        <p><a class="btn btn-primary" href="app/index.html#inbox/maya">Work the Maya Chen thread</a> <a class="btn btn-ghost" href="app/index.html#dashboard">Start at the dashboard</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <p class="eyebrow">Pricing</p>
+        <h2>Example pricing — not final</h2>
+        <p class="price-flag" role="note"><strong>Example pricing — not final.</strong> These tiers show how a subscription could be packaged. They are not an offer, not a quote for your company, and not a public price list. The sample desk itself is free to open.</p>
+        <div class="price-grid">
+          <article class="card price">
+            <h3>Desk</h3>
+            <p class="amount">$79 <span>example / month</span></p>
+            <p>For an owner who still writes the quotes.</p>
+            <ul>
+              <li>1 login</li>
+              <li>Shared inbox</li>
+              <li>Inventory and quote builder</li>
+              <li>Up to 40 jobs a month</li>
+            </ul>
+            <p class="fine">Example price, not final.</p>
+          </article>
+          <article class="card price featured">
+            <p class="tag">Fits a small office</p>
+            <h3>Crew</h3>
+            <p class="amount">$189 <span>example / month</span></p>
+            <p>For an office that quotes while the trucks are out.</p>
+            <ul>
+              <li>5 logins</li>
+              <li>Approval before a quote is sent</li>
+              <li>Pipeline and follow-up drafts</li>
+              <li>Jobs calendar and rate card</li>
+            </ul>
+            <p class="fine">Example price, not final. This is the shape of the sample desk.</p>
+          </article>
+          <article class="card price">
+            <h3>Yard</h3>
+            <p class="amount">$349 <span>example / month</span></p>
+            <p>A sketch of a larger plan, for a company running more than one crew a day.</p>
+            <ul>
+              <li>15 logins</li>
+              <li>Room for a second rate card</li>
+              <li>Specialty-fee table, as in the demo</li>
+              <li>Hypothetical priority email support</li>
+            </ul>
+            <p class="fine">Example price, not final. The demo includes one rate card.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions an office actually asks</h2>
+        <div class="card">
+          <details open>
+            <summary>Will a customer see a price before we do?</summary>
+            <p>No. Sending stays off until someone approves the quote. The draft inventory is marked as office-only in the sample inbox.</p>
+          </details>
+          <details>
+            <summary>Is this a real model looking at the photos?</summary>
+            <p>Not in this demo. The desk uses written rules: labels on the sample photos, words in the message, and a cube sheet you can edit. The same photos produce the same inventory every time. A production version would need a model you can audit. The approval step stays either way.</p>
+          </details>
+          <details>
+            <summary>Can we change the rates?</summary>
+            <p>Yes. Settings holds the hourly rate by crew size, specialty fees, the binding cushion, the deposit, and the planning speeds. The numbers you see first are a sample rate card for Northline Moving.</p>
+          </details>
+          <details>
+            <summary>Hourly or flat?</summary>
+            <p>Both. Hourly is hours times your crew rate, plus specialty fees. Flat adds a cushion you set — the sample is 12% — on labor and extra truck time, and the figure you send is binding if the inventory does not change. You pick the mode on each quote.</p>
+          </details>
+          <details>
+            <summary>What if the inventory is wrong?</summary>
+            <p>Change it. Quantities, cubic feet, and access flags are editable. Rebuilding from the chat replaces the draft with a fresh one from the same rules. A quote that was already sent stays locked until you revise it.</p>
+          </details>
+          <details>
+            <summary>What happens to photos and the waitlist?</summary>
+            <p>They stay in this browser, in local storage. This demo has no server and no account. Clearing site data clears the desk. Google Fonts may be requested if your browser can reach them; the pages also use system fonts.</p>
+          </details>
+          <details>
+            <summary>Does the customer really pay in the chat?</summary>
+            <p>In the demo you can play the customer side and mark a deposit paid. No payment is taken. The job is added to the calendar so you can see the rest of the day.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="waitlist">
+      <div class="wrap wait">
+        <div>
+          <p class="eyebrow">Waitlist</p>
+          <h2>Tell us who you are.</h2>
+          <p>We save it on this browser only, so you can see the form work. Nothing is sent to a server. This is not a contract and not a reservation.</p>
+        </div>
+        <div>
+          <div id="saved-note" class="saved-note" hidden></div>
+          <form id="waitlist-form" novalidate>
+            <div id="form-errors" class="form-errors" hidden tabindex="-1"></div>
+            <div class="grid">
+              <label>Your name
+                <input id="wl-name" name="name" autocomplete="name" required>
+                <span class="field-error" id="err-name"></span>
+              </label>
+              <label>Work email
+                <input id="wl-email" name="email" type="email" autocomplete="email" required>
+                <span class="field-error" id="err-email"></span>
+              </label>
+              <label>Company
+                <input id="wl-company" name="company" autocomplete="organization" required>
+                <span class="field-error" id="err-company"></span>
+              </label>
+              <label>Trucks you run
+                <select id="wl-trucks" name="trucks" required>
+                  <option value="">Choose</option>
+                </select>
+                <span class="field-error" id="err-trucks"></span>
+              </label>
+              <label>Role
+                <select id="wl-role" name="role" required>
+                  <option value="">Choose</option>
+                  <option>Owner</option>
+                  <option>Office manager</option>
+                  <option>Dispatcher</option>
+                  <option>Estimator</option>
+                  <option>Other</option>
+                </select>
+                <span class="field-error" id="err-role"></span>
+              </label>
+              <label class="wide">Note <span class="hint">Optional</span>
+                <textarea id="wl-note" name="note" maxlength="400"></textarea>
+              </label>
+            </div>
+            <p><button class="btn btn-primary" type="submit">Join the waitlist</button></p>
+          </form>
+          <div id="waitlist-success" class="success" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#f4efe6"/>
+            <circle cx="14" cy="14" r="6.5" fill="none" stroke="#1e4a42" stroke-width="2"/>
+            <circle cx="14" cy="14" r="2.2" fill="#c4622d"/>
+            <path d="M19 19 L25 25" stroke="#1e4a42" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          LoadLens
+        </a>
+        <p>Quoting desk demo for independent movers. Sample customers are fictional.</p>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="app/index.html">Open the app</a>
+      </nav>
+    </div>
+  </footer>
+  <noscript><p class="wrap">The waitlist form needs JavaScript to save on this browser. The rest of this page is readable without it. The sample desk is at <a href="app/index.html">app/index.html</a>.</p></noscript>
+  <script src="js/estimate.js"></script>
+  <script src="js/scenes.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
